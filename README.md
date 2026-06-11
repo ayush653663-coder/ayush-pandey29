@@ -5,20 +5,20 @@
 
 ## 🔭  What I'm Exploring:
 - 🎓 I’m currently studying **Computer Science & Engineering at Chandigarh University**
-- 💻 I build **Frontend Projects using HTML, CSS, JavaScript**
+- 💻 I build **Fullstack Projects using HTML, CSS, JavaScript, React, Node.js, Express.js, Tailwind CSS, API**
 - 🎨 Passionate about **UI/UX Design and Figma**
-- 🌱 Currently learning **Advanced JavaScript & Frontend Development**
+- 🌱 Currently learning **Advanced JavaScript & Fullstack Development**
 - 🚀 Working on improving my **Web Development & Design Skills**
 
 ## 🛠 Tech Stack (Learning & Building)
-**Frontend:** HTML, CSS, JavaScript  
+**Frontend:** HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS
+**Backened:** Node.js, API, Express.js, Authentication 
 **Design:** Figma, Canva  
 **Tools:** <p><img src="https://skillicons.dev/icons?i=git,github,vscode" /></p> 
 
 ## 🏆 Hackathon Participation
-- Upcoming Goals: Preparing with my team for HackXtreme 2026 (Microsoft Gurugram).
-- Experience: Participated in Hack with UP, gaining hands-on experience building projects under pressure.
-- Current Focus: Improving my JavaScript skills by building real-world projects, designing better user interfaces in Figma, and integrating AI features into our hackathon prototypes.
+- Experience: Participated in Hack with UP,Hack4Good, gaining hands-on experience building projects under pressure.
+- Current Focus: Improving my React skills by building real-world projects, designing better user interfaces in Figma, and integrating AI features into our hackathon prototypes.
 ## 📫 Connect with Me
 <a href="https://www.linkedin.com/in/ayush-pandey-673073220/">
   <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
